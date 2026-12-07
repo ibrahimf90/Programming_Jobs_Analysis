@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+  color: #1e293b;
+}
+
+header {
+  background: #14213d;
+  color: white;
+  padding: 35px 5%;
+}
+
+header h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #cbd5e1;
+}
+
+main {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #14213d;
+}
+
+#kpi-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.kpi-card {
+  background: #eef2f8;
+  padding: 22px;
+  border-radius: 10px;
+}
+
+.kpi-card h3 {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.kpi-card p {
+  font-size: 26px;
+  font-weight: bold;
+  color: #14213d;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #64748b;
+  font-size: 13px;
+}
+footer a {
+  color: #64748b;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #2563eb;
+}
+
+@media (max-width: 700px) {
+  #kpi-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
+}
+
+#category-chart,
+#salary-chart,
+#skills-chart,
+#work-chart {
+  width: 100%;
+  position: relative;
+}
+
+#category-chart,
+#salary-chart,
+#skills-chart {
+  min-height: 400px;
+}
+
+#work-chart {
+  max-width: 500px;
+  margin: 0 auto;
+}
+.section-note {
+  font-size: 13px;
+  color: #64748b;
+  margin-top: -10px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+canvas {
+  width: 100% !important;
+  max-height: 420px;
+}
+
+#work-chart {
+  max-width: 450px;
+  margin: 0 auto;
+}
+section {
+  border: 1px solid #e2e8f0;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 700px) {
+  main {
+    margin: 15px auto;
+    padding: 0 12px;
+  }
+
+  section {
+    padding: 18px 14px;
+  }
+
+  section h2 {
+    font-size: 18px;
+  }
+
+  canvas {
+    max-height: 350px;
+  }
+}
+
+#about p {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+#about a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+#about a:hover {
+  text-decoration: underline;
+}
+
+#project p {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}

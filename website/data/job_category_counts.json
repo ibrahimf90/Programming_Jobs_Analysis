@@ -1,0 +1,42 @@
+[
+    {
+        "Job Category": "Data Analyst",
+        "Total Jobs": "196075"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Total Jobs": "186241"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Total Jobs": "172286"
+    },
+    {
+        "Job Category": "Business Analyst",
+        "Total Jobs": "49063"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Total Jobs": "44929"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Total Jobs": "44563"
+    },
+    {
+        "Job Category": "Senior Data Scientist",
+        "Total Jobs": "36957"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Total Jobs": "29216"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Total Jobs": "14080"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Total Jobs": "12331"
+    }
+]

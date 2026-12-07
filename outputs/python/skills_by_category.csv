@@ -1,0 +1,101 @@
+﻿Job Category,Skill,Job Postings
+Business Analyst,sql,17346
+Business Analyst,excel,17108
+Business Analyst,tableau,9313
+Business Analyst,power bi,9229
+Business Analyst,python,8089
+Business Analyst,powerpoint,4583
+Business Analyst,r,4032
+Business Analyst,word,3666
+Business Analyst,sap,3641
+Business Analyst,azure,2533
+Cloud Engineer,python,3116
+Cloud Engineer,aws,3075
+Cloud Engineer,azure,2943
+Cloud Engineer,sql,2227
+Cloud Engineer,linux,1637
+Cloud Engineer,terraform,1607
+Cloud Engineer,kubernetes,1554
+Cloud Engineer,java,1217
+Cloud Engineer,gcp,1200
+Cloud Engineer,docker,1152
+Data Analyst,sql,92428
+Data Analyst,excel,66860
+Data Analyst,python,57190
+Data Analyst,tableau,46455
+Data Analyst,power bi,39380
+Data Analyst,r,29996
+Data Analyst,sas,13999
+Data Analyst,powerpoint,13822
+Data Analyst,word,13562
+Data Analyst,sap,11280
+Data Engineer,sql,113130
+Data Engineer,python,108022
+Data Engineer,aws,62049
+Data Engineer,azure,60674
+Data Engineer,spark,53656
+Data Engineer,java,35559
+Data Engineer,kafka,29073
+Data Engineer,hadoop,28815
+Data Engineer,scala,28716
+Data Engineer,databricks,27477
+Data Scientist,python,113711
+Data Scientist,sql,78982
+Data Scientist,r,59566
+Data Scientist,tableau,29445
+Data Scientist,aws,26256
+Data Scientist,spark,24286
+Data Scientist,azure,21664
+Data Scientist,tensorflow,19153
+Data Scientist,excel,17545
+Data Scientist,java,16254
+Machine Learning Engineer,python,9677
+Machine Learning Engineer,pytorch,4388
+Machine Learning Engineer,tensorflow,4302
+Machine Learning Engineer,aws,3781
+Machine Learning Engineer,sql,3487
+Machine Learning Engineer,azure,2729
+Machine Learning Engineer,spark,2713
+Machine Learning Engineer,docker,2663
+Machine Learning Engineer,java,2347
+Machine Learning Engineer,kubernetes,2308
+Senior Data Analyst,sql,17709
+Senior Data Analyst,python,11051
+Senior Data Analyst,tableau,9989
+Senior Data Analyst,excel,8289
+Senior Data Analyst,r,6234
+Senior Data Analyst,power bi,6004
+Senior Data Analyst,sas,2759
+Senior Data Analyst,azure,2273
+Senior Data Analyst,powerpoint,2148
+Senior Data Analyst,aws,2127
+Senior Data Engineer,python,28884
+Senior Data Engineer,sql,28594
+Senior Data Engineer,aws,19332
+Senior Data Engineer,azure,16177
+Senior Data Engineer,spark,16046
+Senior Data Engineer,java,10126
+Senior Data Engineer,kafka,9677
+Senior Data Engineer,snowflake,9100
+Senior Data Engineer,airflow,8694
+Senior Data Engineer,scala,8617
+Senior Data Scientist,python,25915
+Senior Data Scientist,sql,18605
+Senior Data Scientist,r,12724
+Senior Data Scientist,aws,7448
+Senior Data Scientist,spark,6617
+Senior Data Scientist,tableau,5944
+Senior Data Scientist,azure,5518
+Senior Data Scientist,tensorflow,5047
+Senior Data Scientist,pytorch,4374
+Senior Data Scientist,pandas,3603
+Software Engineer,python,15254
+Software Engineer,sql,12341
+Software Engineer,aws,10446
+Software Engineer,java,9859
+Software Engineer,azure,7103
+Software Engineer,kubernetes,6624
+Software Engineer,docker,6314
+Software Engineer,linux,5537
+Software Engineer,javascript,5026
+Software Engineer,git,4650

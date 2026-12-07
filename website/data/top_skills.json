@@ -1,0 +1,82 @@
+[
+    {
+        "Skill": "sql",
+        "Job Postings": "384849"
+    },
+    {
+        "Skill": "python",
+        "Job Postings": "380909"
+    },
+    {
+        "Skill": "aws",
+        "Job Postings": "145381"
+    },
+    {
+        "Skill": "azure",
+        "Job Postings": "132527"
+    },
+    {
+        "Skill": "r",
+        "Job Postings": "130892"
+    },
+    {
+        "Skill": "tableau",
+        "Job Postings": "127213"
+    },
+    {
+        "Skill": "excel",
+        "Job Postings": "127018"
+    },
+    {
+        "Skill": "spark",
+        "Job Postings": "114609"
+    },
+    {
+        "Skill": "power bi",
+        "Job Postings": "98147"
+    },
+    {
+        "Skill": "java",
+        "Job Postings": "85612"
+    },
+    {
+        "Skill": "hadoop",
+        "Job Postings": "64842"
+    },
+    {
+        "Skill": "scala",
+        "Job Postings": "56886"
+    },
+    {
+        "Skill": "snowflake",
+        "Job Postings": "55015"
+    },
+    {
+        "Skill": "databricks",
+        "Job Postings": "53182"
+    },
+    {
+        "Skill": "gcp",
+        "Job Postings": "50727"
+    },
+    {
+        "Skill": "git",
+        "Job Postings": "50226"
+    },
+    {
+        "Skill": "kafka",
+        "Job Postings": "49926"
+    },
+    {
+        "Skill": "airflow",
+        "Job Postings": "45254"
+    },
+    {
+        "Skill": "oracle",
+        "Job Postings": "45221"
+    },
+    {
+        "Skill": "nosql",
+        "Job Postings": "45070"
+    }
+]

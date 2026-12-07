@@ -1,0 +1,502 @@
+[
+    {
+        "Job Category": "Business Analyst",
+        "Skill": "sql",
+        "Job Postings": "17346"
+    },
+    {
+        "Job Category": "Business Analyst",
+        "Skill": "excel",
+        "Job Postings": "17108"
+    },
+    {
+        "Job Category": "Business Analyst",
+        "Skill": "tableau",
+        "Job Postings": "9313"
+    },
+    {
+        "Job Category": "Business Analyst",
+        "Skill": "power bi",
+        "Job Postings": "9229"
+    },
+    {
+        "Job Category": "Business Analyst",
+        "Skill": "python",
+        "Job Postings": "8089"
+    },
+    {
+        "Job Category": "Business Analyst",
+        "Skill": "powerpoint",
+        "Job Postings": "4583"
+    },
+    {
+        "Job Category": "Business Analyst",
+        "Skill": "r",
+        "Job Postings": "4032"
+    },
+    {
+        "Job Category": "Business Analyst",
+        "Skill": "word",
+        "Job Postings": "3666"
+    },
+    {
+        "Job Category": "Business Analyst",
+        "Skill": "sap",
+        "Job Postings": "3641"
+    },
+    {
+        "Job Category": "Business Analyst",
+        "Skill": "azure",
+        "Job Postings": "2533"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Skill": "python",
+        "Job Postings": "3116"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Skill": "aws",
+        "Job Postings": "3075"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Skill": "azure",
+        "Job Postings": "2943"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Skill": "sql",
+        "Job Postings": "2227"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Skill": "linux",
+        "Job Postings": "1637"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Skill": "terraform",
+        "Job Postings": "1607"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Skill": "kubernetes",
+        "Job Postings": "1554"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Skill": "java",
+        "Job Postings": "1217"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Skill": "gcp",
+        "Job Postings": "1200"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Skill": "docker",
+        "Job Postings": "1152"
+    },
+    {
+        "Job Category": "Data Analyst",
+        "Skill": "sql",
+        "Job Postings": "92428"
+    },
+    {
+        "Job Category": "Data Analyst",
+        "Skill": "excel",
+        "Job Postings": "66860"
+    },
+    {
+        "Job Category": "Data Analyst",
+        "Skill": "python",
+        "Job Postings": "57190"
+    },
+    {
+        "Job Category": "Data Analyst",
+        "Skill": "tableau",
+        "Job Postings": "46455"
+    },
+    {
+        "Job Category": "Data Analyst",
+        "Skill": "power bi",
+        "Job Postings": "39380"
+    },
+    {
+        "Job Category": "Data Analyst",
+        "Skill": "r",
+        "Job Postings": "29996"
+    },
+    {
+        "Job Category": "Data Analyst",
+        "Skill": "sas",
+        "Job Postings": "13999"
+    },
+    {
+        "Job Category": "Data Analyst",
+        "Skill": "powerpoint",
+        "Job Postings": "13822"
+    },
+    {
+        "Job Category": "Data Analyst",
+        "Skill": "word",
+        "Job Postings": "13562"
+    },
+    {
+        "Job Category": "Data Analyst",
+        "Skill": "sap",
+        "Job Postings": "11280"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Skill": "sql",
+        "Job Postings": "113130"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Skill": "python",
+        "Job Postings": "108022"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Skill": "aws",
+        "Job Postings": "62049"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Skill": "azure",
+        "Job Postings": "60674"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Skill": "spark",
+        "Job Postings": "53656"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Skill": "java",
+        "Job Postings": "35559"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Skill": "kafka",
+        "Job Postings": "29073"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Skill": "hadoop",
+        "Job Postings": "28815"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Skill": "scala",
+        "Job Postings": "28716"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Skill": "databricks",
+        "Job Postings": "27477"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Skill": "python",
+        "Job Postings": "113711"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Skill": "sql",
+        "Job Postings": "78982"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Skill": "r",
+        "Job Postings": "59566"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Skill": "tableau",
+        "Job Postings": "29445"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Skill": "aws",
+        "Job Postings": "26256"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Skill": "spark",
+        "Job Postings": "24286"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Skill": "azure",
+        "Job Postings": "21664"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Skill": "tensorflow",
+        "Job Postings": "19153"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Skill": "excel",
+        "Job Postings": "17545"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Skill": "java",
+        "Job Postings": "16254"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Skill": "python",
+        "Job Postings": "9677"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Skill": "pytorch",
+        "Job Postings": "4388"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Skill": "tensorflow",
+        "Job Postings": "4302"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Skill": "aws",
+        "Job Postings": "3781"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Skill": "sql",
+        "Job Postings": "3487"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Skill": "azure",
+        "Job Postings": "2729"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Skill": "spark",
+        "Job Postings": "2713"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Skill": "docker",
+        "Job Postings": "2663"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Skill": "java",
+        "Job Postings": "2347"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Skill": "kubernetes",
+        "Job Postings": "2308"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Skill": "sql",
+        "Job Postings": "17709"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Skill": "python",
+        "Job Postings": "11051"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Skill": "tableau",
+        "Job Postings": "9989"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Skill": "excel",
+        "Job Postings": "8289"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Skill": "r",
+        "Job Postings": "6234"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Skill": "power bi",
+        "Job Postings": "6004"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Skill": "sas",
+        "Job Postings": "2759"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Skill": "azure",
+        "Job Postings": "2273"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Skill": "powerpoint",
+        "Job Postings": "2148"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Skill": "aws",
+        "Job Postings": "2127"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Skill": "python",
+        "Job Postings": "28884"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Skill": "sql",
+        "Job Postings": "28594"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Skill": "aws",
+        "Job Postings": "19332"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Skill": "azure",
+        "Job Postings": "16177"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Skill": "spark",
+        "Job Postings": "16046"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Skill": "java",
+        "Job Postings": "10126"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Skill": "kafka",
+        "Job Postings": "9677"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Skill": "snowflake",
+        "Job Postings": "9100"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Skill": "airflow",
+        "Job Postings": "8694"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Skill": "scala",
+        "Job Postings": "8617"
+    },
+    {
+        "Job Category": "Senior Data Scientist",
+        "Skill": "python",
+        "Job Postings": "25915"
+    },
+    {
+        "Job Category": "Senior Data Scientist",
+        "Skill": "sql",
+        "Job Postings": "18605"
+    },
+    {
+        "Job Category": "Senior Data Scientist",
+        "Skill": "r",
+        "Job Postings": "12724"
+    },
+    {
+        "Job Category": "Senior Data Scientist",
+        "Skill": "aws",
+        "Job Postings": "7448"
+    },
+    {
+        "Job Category": "Senior Data Scientist",
+        "Skill": "spark",
+        "Job Postings": "6617"
+    },
+    {
+        "Job Category": "Senior Data Scientist",
+        "Skill": "tableau",
+        "Job Postings": "5944"
+    },
+    {
+        "Job Category": "Senior Data Scientist",
+        "Skill": "azure",
+        "Job Postings": "5518"
+    },
+    {
+        "Job Category": "Senior Data Scientist",
+        "Skill": "tensorflow",
+        "Job Postings": "5047"
+    },
+    {
+        "Job Category": "Senior Data Scientist",
+        "Skill": "pytorch",
+        "Job Postings": "4374"
+    },
+    {
+        "Job Category": "Senior Data Scientist",
+        "Skill": "pandas",
+        "Job Postings": "3603"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Skill": "python",
+        "Job Postings": "15254"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Skill": "sql",
+        "Job Postings": "12341"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Skill": "aws",
+        "Job Postings": "10446"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Skill": "java",
+        "Job Postings": "9859"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Skill": "azure",
+        "Job Postings": "7103"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Skill": "kubernetes",
+        "Job Postings": "6624"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Skill": "docker",
+        "Job Postings": "6314"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Skill": "linux",
+        "Job Postings": "5537"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Skill": "javascript",
+        "Job Postings": "5026"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Skill": "git",
+        "Job Postings": "4650"
+    }
+]

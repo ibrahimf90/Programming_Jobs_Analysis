@@ -1,0 +1,82 @@
+[
+    {
+        "Job Category": "Senior Data Scientist",
+        "Salary Records": "1690",
+        "Average Salary": "154206.29",
+        "Median Salary": "155500.0",
+        "Minimum Salary": "45000.0",
+        "Maximum Salary": "890000.0"
+    },
+    {
+        "Job Category": "Senior Data Engineer",
+        "Salary Records": "1591",
+        "Average Salary": "145840.61",
+        "Median Salary": "147500.0",
+        "Minimum Salary": "35000.0",
+        "Maximum Salary": "425000.0"
+    },
+    {
+        "Job Category": "Data Scientist",
+        "Salary Records": "5922",
+        "Average Salary": "135988.84",
+        "Median Salary": "127500.0",
+        "Minimum Salary": "27000.0",
+        "Maximum Salary": "960000.0"
+    },
+    {
+        "Job Category": "Data Engineer",
+        "Salary Records": "4500",
+        "Average Salary": "130125.6",
+        "Median Salary": "125000.0",
+        "Minimum Salary": "15000.0",
+        "Maximum Salary": "525000.0"
+    },
+    {
+        "Job Category": "Machine Learning Engineer",
+        "Salary Records": "576",
+        "Average Salary": "126774.32",
+        "Median Salary": "106415.0",
+        "Minimum Salary": "30000.0",
+        "Maximum Salary": "325000.0"
+    },
+    {
+        "Job Category": "Senior Data Analyst",
+        "Salary Records": "1131",
+        "Average Salary": "113911.36",
+        "Median Salary": "111175.0",
+        "Minimum Salary": "30000.0",
+        "Maximum Salary": "425000.0"
+    },
+    {
+        "Job Category": "Software Engineer",
+        "Salary Records": "467",
+        "Average Salary": "113393.76",
+        "Median Salary": "99150.0",
+        "Minimum Salary": "28000.0",
+        "Maximum Salary": "375000.0"
+    },
+    {
+        "Job Category": "Cloud Engineer",
+        "Salary Records": "65",
+        "Average Salary": "111268.45",
+        "Median Salary": "90000.0",
+        "Minimum Salary": "42000.0",
+        "Maximum Salary": "280000.0"
+    },
+    {
+        "Job Category": "Data Analyst",
+        "Salary Records": "5451",
+        "Average Salary": "93841.91",
+        "Median Salary": "90000.0",
+        "Minimum Salary": "25000.0",
+        "Maximum Salary": "650000.0"
+    },
+    {
+        "Job Category": "Business Analyst",
+        "Salary Records": "610",
+        "Average Salary": "91082.61",
+        "Median Salary": "85000.0",
+        "Minimum Salary": "16500.0",
+        "Maximum Salary": "387460.0"
+    }
+]

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Programming Jobs Analysis | 2023</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Programming Jobs Analysis</h1>
+      <p>Data Analytics Project | 2023</p>
+    </header>
+
+    <main>
+      <section id="overview">
+        <h2>Job Market Overview</h2>
+        <div id="kpi-container"></div>
+      </section>
+
+      <section id="categories">
+        <h2>Job Categories</h2>
+        <div id="category-chart"></div>
+      </section>
+
+      <section id="salaries">
+        <h2>Salary Analysis</h2>
+        <p class="section-note">
+          Salary analysis is based only on job postings with available annual
+          salary data (22,003 records).
+        </p>
+        <div id="salary-chart">
+          <canvas id="salaryCanvas"></canvas>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Most In-Demand Skills</h2>
+        <div id="skills-chart">
+          <canvas id="skillsCanvas"></canvas>
+        </div>
+      </section>
+
+      <section id="work">
+        <h2>Work Arrangements</h2>
+        <div id="work-chart">
+          <canvas id="workCanvas"></canvas>
+        </div>
+      </section>
+      <section id="schedule">
+        <h2>Job Schedule Types</h2>
+        <div id="schedule-chart">
+          <canvas id="scheduleCanvas"></canvas>
+        </div>
+      </section>
+      <section id="about">
+        <h2>About the Data</h2>
+        <p>
+          This project analyzes 785,741 technology job postings collected from
+          2023, covering 10 job categories.
+        </p>
+        <p>
+          The analysis explores job demand, salary trends, in-demand skills,
+          remote work, and job schedule types.
+        </p>
+        <p>
+          Salary analysis is limited to postings with available annual salary
+          information.
+        </p>
+        <p>
+          Data Source:
+          <a
+            href="https://huggingface.co/datasets/ASNVS/jobs_skill_based"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Hugging Face – Jobs Skill Based Dataset
+          </a>
+        </p>
+      </section>
+      <section id="project">
+        <h2>Project Summary</h2>
+
+        <p>
+          This project was developed using Python, SQL, Excel, and JavaScript to
+          analyze technology job market data.
+        </p>
+
+        <p>
+          Python was used for data analysis and processing, SQLite for data
+          storage, Excel for dashboard development, and HTML, CSS, and
+          JavaScript for the interactive website.
+        </p>
+
+        <p>
+          The goal is to explore job market demand, salary information,
+          technical skills, and work arrangements across different technology
+          roles.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Designed & Developed by
+        <a
+          href="https://ibrahimf90.netlify.app"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ibrahim Fayyad
+        </a>
+      </p>
+      <p>Programming Jobs Analysis | 2023</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
