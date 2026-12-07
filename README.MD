@@ -115,6 +115,11 @@ An interactive Excel dashboard presenting job demand, salary insights, technical
 
 A web-based dashboard built with HTML, CSS, JavaScript, and Chart.js to visualize the project findings.
 
+### Live Website
+
+[View Interactive Dashboard](https://programming-jobs-analysis.netlify.app/)
+
+
 ## Limitations
 
 - All job postings in this dataset are from 2023; this project does not provide year-over-year comparisons.
